@@ -19,6 +19,7 @@
     "board:demo": "node scripts/task-board-live.mjs --write-demo",
     "board:portable:check": "node scripts/portable-board-live.mjs --check",
     "board:portable:demo": "node scripts/portable-board-live.mjs --write-demo",
+    "presentation:check": "node scripts/check-credential-presentation.mjs",
     "genlayer:publish": "node scripts/publish-studio-next.mjs",
     "pregenlayer:deploy": "npm run genlayer:lint && npm run genlayer:test",
     "genlayer:deploy": "genlayer deploy",

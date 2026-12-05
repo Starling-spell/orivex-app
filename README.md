@@ -64,6 +64,12 @@ The new board can qualify agents using finalized SUCCESS credentials from the
 previous Orivex registry. See the [implementation, deployment evidence and
 verification walkthrough](docs/MILESTONE-V2.md).
 
+## Consented credential presentations (milestone v3)
+
+Verifiers can request a credential from a named holder and issuer. The holder
+selects one verified proof and can withdraw consent. See the
+[contract walkthrough and simulator checks](docs/MILESTONE-V3.md).
+
 ## Credential-gated task board (milestone v1)
 
 The [live task board](https://orivexapp.vercel.app/#deploy) adds open assignment:

@@ -11,5 +11,6 @@ const result = spawnSync(python, ["-m", "pytest", "-p", "gltest.direct.pytest_pl
 });
 if (result.error) console.error(result.error.message);
 if (result.status !== 0) process.exit(result.status ?? 1);
-const deployment = spawnSync(process.execPath, ["--test", "tests/genlayer/deploy.check.mjs"], { stdio: "inherit" });
+const deployment = spawnSync(process.execPath, ["--test", "tests/genlayer/deploy.check.mjs",
+  "tests/genlayer/presentation.check.mjs"], { stdio: "inherit" });
 process.exit(deployment.status ?? 1);
