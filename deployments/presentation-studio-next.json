@@ -1,0 +1,73 @@
+{
+  "sourceSha256": "635390519d39729a7408af7e1ccbcb6315679f683fbccc63c4572f9febd7b5d3",
+  "transactions": {
+    "deploy": "0x434e8ab9887a46313289838fdbc7e375fc2979217fe22262a4a51309afc22f6f",
+    "createTask": "0xde52258b45eeb8e7fe362643fadf5bb32c3180bd0355c1e13a563c3082eb28c8",
+    "submitProof": "0x92e924acda565a3d6e8838cf003554197e64c028120050a5a63690c3f3aa3a97",
+    "verifyProof": "0x502920a5a6329c03890c762c45ae397ab6e5b01576fbd4fd1e417f133c72a37a",
+    "openRequest": "0x020e612f1c0aeef7198fa2290afe5f61f5507d7f8c682254dbc34a3d066213a4",
+    "present": "0xf59a04aa2d6a873713630aaf2d1bfcb47e1ed514231d1aae2e75daf40916ff2c",
+    "withdraw": "0x538dc127c9e96a3ff6512731da4d02fabb9ac0ff404bdca4203f5d129b5ce057"
+  },
+  "config": {
+    "chainId": 61997,
+    "contract": "0x903f22919c9105Fdc3D40e55709D8419c4fC584e",
+    "registry": "0xA77cb6DD2A3bC037df86F610eba1CAB4548e9B61",
+    "verifier": "0x7beb442a4c517dc224f2e5137b80B09Ff253C3AC",
+    "holder": "0xCA2F8E8c536Eb48A693cc6E1AaEeBB1bfF5FB2d7",
+    "issuer": "0x18d2cA2F14D4Bf129B69ccBdbC91e68d7441a99a",
+    "requestId": "demo-47fd9e39a5c14ca4",
+    "proofHash": "dd4b10fe1d0843ecf18f74c3cc0db8919ac0d5dd9a2f227cdd2009d4fdab6a6a"
+  },
+  "active": {
+    "chain_id": 61997,
+    "contract": "0x903f22919c9105fdc3d40e55709d8419c4fc584e",
+    "created_at": 1796624622,
+    "domain": "orivex.credential-presentation.v1",
+    "effective_status": "PRESENTED",
+    "expires_at": 1797229420,
+    "holder": "0xca2f8e8c536eb48a693cc6e1aaeebb1bff5fb2d7",
+    "issuer": "0x18d2ca2f14d4bf129b69ccbdbc91e68d7441a99a",
+    "receipt": {
+      "presented_at": 1796624659,
+      "proof_hash": "dd4b10fe1d0843ecf18f74c3cc0db8919ac0d5dd9a2f227cdd2009d4fdab6a6a",
+      "proof_id": 2,
+      "task_id": "orivex:presentation:demo-47fd9e39a5c14ca4"
+    },
+    "receipt_hash": "982aa4edba0d12f248bb89b21a6fa31237b42a46677ee2804355c37f1f205008",
+    "registry": "0xa77cb6dd2a3bc037df86f610eba1cab4548e9b61",
+    "request_id": "demo-47fd9e39a5c14ca4",
+    "status": "PRESENTED",
+    "verifier": "0x7beb442a4c517dc224f2e5137b80b09ff253c3ac"
+  },
+  "activeCheck": {
+    "verified": true,
+    "receiptHash": "982aa4edba0d12f248bb89b21a6fa31237b42a46677ee2804355c37f1f205008",
+    "proofId": 2,
+    "proofHash": "dd4b10fe1d0843ecf18f74c3cc0db8919ac0d5dd9a2f227cdd2009d4fdab6a6a",
+    "expiresAt": 1797229420
+  },
+  "withdrawn": {
+    "chain_id": 61997,
+    "contract": "0x903f22919c9105fdc3d40e55709d8419c4fc584e",
+    "created_at": 1796624622,
+    "domain": "orivex.credential-presentation.v1",
+    "effective_status": "WITHDRAWN",
+    "expires_at": 1797229420,
+    "holder": "0xca2f8e8c536eb48a693cc6e1aaeebb1bff5fb2d7",
+    "issuer": "0x18d2ca2f14d4bf129b69ccbdbc91e68d7441a99a",
+    "receipt": {
+      "presented_at": 1796624659,
+      "proof_hash": "dd4b10fe1d0843ecf18f74c3cc0db8919ac0d5dd9a2f227cdd2009d4fdab6a6a",
+      "proof_id": 2,
+      "task_id": "orivex:presentation:demo-47fd9e39a5c14ca4"
+    },
+    "receipt_hash": "982aa4edba0d12f248bb89b21a6fa31237b42a46677ee2804355c37f1f205008",
+    "registry": "0xa77cb6dd2a3bc037df86f610eba1cab4548e9b61",
+    "request_id": "demo-47fd9e39a5c14ca4",
+    "status": "WITHDRAWN",
+    "verifier": "0x7beb442a4c517dc224f2e5137b80b09ff253c3ac",
+    "withdrawn_at": 1796624700
+  },
+  "checkedAt": "2026-12-07T06:25:42.989Z"
+}

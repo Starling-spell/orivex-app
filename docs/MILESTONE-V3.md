@@ -48,8 +48,25 @@ show whether the holder has withdrawn it since it was exported.
 
 ## Reproduce and inspect the evidence
 
+The [Studio Next evidence](../deployments/presentation-studio-next.json)
+records three test wallets for the issuer, holder and verifier. The issuer
+creates a task in the accepted v2 registry. The holder
+submits the pinned evidence and earns a credential. The verifier opens a
+request and the holder presents the credential, then withdraws the
+presentation. The demo checks the finalized record at each point.
+
 ```sh
 npm ci
+npm run presentation:live:check
+```
+
+The read-only check verifies the published demo's contract source, finalized
+receipts, issued credential, and withdrawn record. It also checks the saved
+active snapshot at its recorded presentation time. To reproduce the writes on
+Studio Next (61997), run `npm run presentation:live:demo`. It uses disposable
+wallets and simulated funds, and records submitted hashes in `artifacts/`.
+
+```sh
 python -m venv .venv-genlayer
 # Activate .venv-genlayer for your shell before installing the pinned tools.
 python -m pip install genlayer-test==0.29.2 genvm-linter==0.11.0
@@ -74,8 +91,6 @@ points. It identifies the accepted implementation with an
 The v2 fallback fix `7b6f4c1` was previously shipped and carries no v3 novelty
 claim. Compare the submitted v3 commit with `76895b1` for the full review range.
 
-This milestone includes new contract source, a consumer CLI and reproducible
-simulation evidence. Public Studio Next deployment of the presentation contract
-is pending. Orivex proofs and presentations are public onchain. Selecting one
-proof limits the receipt's scope. Withdrawal ends consent in this contract and
-does not erase public data or revoke the original task credential.
+Orivex proofs and presentations are public onchain. Selecting one proof limits
+the receipt's scope. Withdrawal ends consent in this contract. The original task
+credential and historical receipt remain available for audit.
